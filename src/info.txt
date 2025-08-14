@@ -1,0 +1,5 @@
+Reglas de componentes
+
+1. Todo componente es una funcion
+2. Todo Componente debe ser nombrado con su primera letra mayuscula (inicia con mayuscula)
+3. Todo componente dentro del return solo puede retornar un elemento

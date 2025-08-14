@@ -1,0 +1,19 @@
+.header{
+    box-shadow: 0px 0px 5px 1px #ccc;
+    padding: 5px;
+    margin-bottom: 5px;
+} 
+.header ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.header ul li{
+    list-style: none;
+    box-shadow: 0px 0px 5px 1px #ccc;
+    margin: 1px 1px 1px 1px;
+}
+.header ul li a{
+    text-decoration: none;
+    justify-content: center;
+}
