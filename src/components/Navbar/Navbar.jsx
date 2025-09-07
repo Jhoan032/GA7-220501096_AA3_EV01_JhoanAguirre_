@@ -1,6 +1,7 @@
 import CartWidget from './CartWidget'
 import estilos from './navbar.module.css'
 import logo from '../../img/logoipsum-395.png'
+import Button from '../button/Button'
 
 function Navbar (props){
     //Al interior de la funcion es que comienzo a escribir mi codigo
@@ -23,6 +24,7 @@ function Navbar (props){
                     <a href="/info">Otra Informacion</a>
                 </li>
             </ul>
+            <Button value='Log In'/>
             <CartWidget/>
         </nav> )
         } else {

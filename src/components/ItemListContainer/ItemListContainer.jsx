@@ -4,6 +4,26 @@ import { useState, useEffect } from 'react';
 import ItemList from '../ItemList/ItemList';
 
 const ItemListContainer = ({saludo}) => {
+     return(
+        <div>
+            <h2>{saludo}</h2>
+            
+            <ItemList/>
+        </div>
+     )
+    
+}
+
+
+
+
+
+
+
+
+
+
+
     // const promesaDeTexto= 'Salio todo bien'
     
     // const task = new Promise((res, rej)=>{
@@ -22,36 +42,35 @@ const ItemListContainer = ({saludo}) => {
     // .catch ((error) =>{console.log('catch: ', error)})
     // .finally (()=>{console.log('finally')})
     // return
-    const [items, setItems] = useState([])
+    // const [items, setItems] = useState([])
 
-    useEffect (() => {
-        const getProducts = new Promise((res,rej) =>{
-           setTimeout(()=>{
-            res(products)
-        }, 3000)
+    // useEffect (() => {
+    //     const getProducts = new Promise((res,rej) =>{
+    //        setTimeout(()=>{
+    //         res(products)
+    //     }, 3000)
         
-    })
-    getProducts
-    .then ((data) =>{console.log("then: ", data)})   
-    .catch ((error) =>{console.log('catch: ', error)})
-    .finally (()=>{console.log('finally')})
-     } ,[])
+    // })
+    // getProducts
+    // .then ((data) =>{console.log("then: ", data)})   
+    // .catch ((error) =>{console.log('catch: ', error)})
+    // .finally (()=>{console.log('finally')})
+    //  } ,[])
 
-     return(
-        <div>
-            <h2>{saludo}</h2>
-            {items.map((item) => {
-              return(
-                <div key={item.id}>
-                     <p>{item.title}</p>
-                     <p>{item.price}</p>
-                 </div>)
-            })}
-            <ItemList/>
-        </div>
-     )
-    
-}
+
+
+
+
+
+// {items.map((item) => {
+//               return(
+//                 <div key={item.id}>
+//                      <p>{item.title}</p>
+//                      <p>{item.price}</p>
+//                  </div>)
+//             })}
+
+
 
 //hock --> ganchos... esto me permite trabajar los estados 
 
