@@ -9,7 +9,6 @@ function Main (){
                 Bievenidos! esta es mi primera app con JavaScript, node.js y React  como framework de desarrollo
             </p> 
             <ItemListContainer saludo ='Bienvenido'/>
-            <API/>
         </div>
     )
 }

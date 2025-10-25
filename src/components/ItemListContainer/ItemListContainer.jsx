@@ -1,27 +1,28 @@
 // funcion callback
 import {products} from '../../mock/products'
-import { useState, useEffect } from 'react';
+import { useState, useEffect, use } from 'react';
 import ItemList from '../ItemList/ItemList';
 
 const ItemListContainer = ({saludo}) => {
+    const [productList, setProductList] = useState ([])
+    const getProducts = () => new Promise((resolve, reject) => {
+        resolve (products)
+    })
+    useEffect (() =>{
+        getProducts()
+        .then(products => setProductList(products))
+        .catch (error => console.error('Error', error))
+    },[])
+    
      return(
+        
         <div>
             <h2>{saludo}</h2>
-            
-            <ItemList/>
+            { <ItemList productList = {productList}/>}
         </div>
      )
     
 }
-
-
-
-
-
-
-
-
-
 
 
     // const promesaDeTexto= 'Salio todo bien'
