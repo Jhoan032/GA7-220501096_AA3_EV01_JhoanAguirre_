@@ -1,7 +1,8 @@
-import CartWidget from './CartWidget'
+import CartWidget from '../CartWidget/CartWidget'
 import estilos from './navbar.module.css'
 import logo from '../../img/logoipsum-395.png'
 import Button from '../button/Button'
+import { Link } from 'react-router-dom'
 
 function Navbar (props){
     //Al interior de la funcion es que comienzo a escribir mi codigo
@@ -9,7 +10,10 @@ function Navbar (props){
    
          if (props.isfooter) { return(
             <nav className={estilos.nav}>
-            <img src={logo} alt=""/>
+            <Link to='/'>
+                <img src={logo} alt=""/>
+            </Link>
+            
             <ul>
                 <li>
                     <a href="Productos">Productos</a>
@@ -25,7 +29,9 @@ function Navbar (props){
                 </li>
             </ul>
             <Button value='Log In'/>
-            <CartWidget/>
+            <Link to='/cart'>          
+             <CartWidget/>
+            </Link>
         </nav> )
         } else {
             return(

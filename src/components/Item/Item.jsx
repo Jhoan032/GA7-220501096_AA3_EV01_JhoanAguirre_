@@ -14,7 +14,7 @@ const Item = ({ title, img, stock, price }) => {
           <h2>{title}</h2>
           <h4>Precio: $ {price}</h4>
           <h5>Stock: {stock}</h5>
-          <Button value='Añadir al carrito' className="secondary"></Button>
+          <Button value='Detalles' className="secondary"></Button>
         </div>
         </div>
       </div>
