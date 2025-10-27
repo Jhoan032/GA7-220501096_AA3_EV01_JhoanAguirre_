@@ -1,9 +1,9 @@
 import Item from "../Item/Item" 
-const ItemList = ({productList})=>{
+const ItemList = ({items})=>{
     return(
         <div>
             {
-            productList.map(item => 
+            items.map(item => 
             <Item 
                 key={item.id}
                 img={item.img}

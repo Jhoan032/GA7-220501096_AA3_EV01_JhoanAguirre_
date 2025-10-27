@@ -4,6 +4,7 @@
     align-items: center;
     padding: 10px;
     box-shadow: 0px 0px 5px 2px;
+    background-color: #eaefb4;
 }
 .nav ul{
     display: flex;
@@ -12,7 +13,7 @@
 }
 .nav ul li{
     list-style: none;
-    box-shadow: 0px 0px 5px 1px #ccc;
+    box-shadow: 0px 0px 5px 1px #8caeee;
     margin: 1px 1px 1px 1px;
 }
 .nav ul li a{
@@ -20,17 +21,16 @@
     justify-content: center;
 }
 .footer{
-    box-shadow: 0px 0px 5px 1px #ccc;
+    box-shadow: 0px 0px 5px 1px #8caeee;
     padding: 5px;
     margin-bottom: 5px;
     width: 100%;
-    background-color: antiquewhite;
-    position: fixed;
+    background-color: #eaefb4;
     bottom: 0px;
+    position: fixed;
     display: flex;
     align-items: center;
     justify-content: space-between;
-   
 }   
 .footer ul{
     display: flex;

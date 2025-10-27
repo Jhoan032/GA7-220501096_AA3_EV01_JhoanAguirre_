@@ -1,6 +1,6 @@
 import ItemListContainer from "../ItemListContainer/ItemListContainer"
 import ItemDetailContainer from '../ItemDetailContainer/ItemDetailContainer'
-import ItemList from "../ItemList/ItemList"
+// import ItemList from "../ItemList/ItemList"
 import {Routes, Route} from 'react-router-dom'
 import CartWidget from "../CartWidget/CartWidget"
 
@@ -17,7 +17,7 @@ function Main (){
                 />
                 <Route 
                 path="/category/:categoryName"
-                element = {<ItemList/>}
+                element = {<ItemListContainer/>}
                 />
                 <Route 
                 path="/detail"

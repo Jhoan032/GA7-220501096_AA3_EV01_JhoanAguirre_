@@ -4,6 +4,7 @@ import {products} from "../../mock/products"
 import ItemDetail from "../ItemDetail/ItemDetail"
 
 const ItemDetailContainer = () => {
+
     const [item, setItem] = useState ({})
 
     const {idProd} = useParams ()

@@ -2,7 +2,8 @@ import CartWidget from '../CartWidget/CartWidget'
 import estilos from './navbar.module.css'
 import logo from '../../img/logoipsum-395.png'
 import Button from '../button/Button'
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
+
 
 function Navbar (props){
     //Al interior de la funcion es que comienzo a escribir mi codigo
@@ -15,18 +16,22 @@ function Navbar (props){
             </Link>
             
             <ul>
-                <li>
-                    <a href="Productos">Productos</a>
+                <NavLink to='/category/remeras'>Remeras</NavLink>
+                <NavLink to='/category/camisas'>Camisas</NavLink>
+                <NavLink to='/category/gorras'>Gorras</NavLink>
+                <NavLink to='/category/contacto'>Contacto</NavLink>
+                {/* <li>
+                    <a href="/remeras">Remeras</a>
                 </li>
                 <li>
-                    <a href="/Categoria">Nosotros</a>
+                    <a href="/gorras">Gorras</a>
+                </li>
+                <li>
+                    <a href="/camisas">camisas</a>
                 </li>
                 <li>
                     <a href="/Contacto">contacto</a>
-                </li>
-                <li>
-                    <a href="/info">Otra Informacion</a>
-                </li>
+                </li> */}
             </ul>
             <Button value='Log In'/>
             <Link to='/cart'>          
