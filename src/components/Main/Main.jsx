@@ -20,7 +20,7 @@ function Main (){
                 element = {<ItemListContainer/>}
                 />
                 <Route 
-                path="/detail"
+                path="/detail/:idProd"
                 element = {<ItemDetailContainer/>}
                 />
                 <Route 

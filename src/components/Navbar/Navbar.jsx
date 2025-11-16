@@ -16,10 +16,10 @@ function Navbar (props){
             </Link>
             
             <ul>
-                <NavLink to='/category/remeras'>Remeras</NavLink>
-                <NavLink to='/category/camisas'>Camisas</NavLink>
-                <NavLink to='/category/gorras'>Gorras</NavLink>
-                <NavLink to='/category/contacto'>Contacto</NavLink>
+                <NavLink className="info_ti" to='/category/remeras'>Remeras</NavLink>
+                <NavLink className="info_ti" to='/category/camisas'>Camisas</NavLink>
+                <NavLink className="info_ti" to='/category/gorras'>Gorras</NavLink>
+                <NavLink className="info_ti" to='/category/contacto'>Contacto</NavLink>
                 {/* <li>
                     <a href="/remeras">Remeras</a>
                 </li>

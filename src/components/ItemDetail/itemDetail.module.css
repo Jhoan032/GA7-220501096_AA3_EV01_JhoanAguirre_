@@ -1,0 +1,20 @@
+.detail{
+    display: flex;
+    padding: 10px;
+    border: solid 5px black;
+    margin: 10px;
+    background-color:#93befd87;
+    align-items: flex-start;
+}
+.detail img{
+    width: 400px;
+    height: 420px;
+    border-radius: 8px; 
+}
+.detail h2{
+    font-size: 35px;
+}
+.detail h3{
+    font-size: 25px;
+    color: rgb(249, 101, 55);
+}

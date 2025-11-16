@@ -4,9 +4,7 @@ import {products} from "../../mock/products"
 import ItemDetail from "../ItemDetail/ItemDetail"
 
 const ItemDetailContainer = () => {
-
     const [item, setItem] = useState ({})
-
     const {idProd} = useParams ()
 
     useEffect(() =>{
@@ -15,6 +13,7 @@ const ItemDetailContainer = () => {
                 const prod = products.find (
                     prod => prod.id === Number(idProd)
                 )
+                resolve(prod)
             })
 
         getProduct()

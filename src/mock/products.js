@@ -14,7 +14,7 @@ export const products =[
         price: 300,
         stock:10,
         category:'camisas',
-        img:'https://www.devre.la/media/catalog/product/d/e/devre-camisa-vestir_44d000265-060_001_1.jpg'
+        img:'https://m.media-amazon.com/images/I/51cnqSAJPuL._AC_UY1000_.jpg'
     },
     
     {

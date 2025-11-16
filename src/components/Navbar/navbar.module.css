@@ -4,7 +4,7 @@
     align-items: center;
     padding: 10px;
     box-shadow: 0px 0px 5px 2px;
-    background-color: #eaefb4;
+    background-color: #4287ef87;
 }
 .nav ul{
     display: flex;
@@ -12,22 +12,23 @@
     gap: 20px;
 }
 .nav ul li{
-    list-style: none;
-    box-shadow: 0px 0px 5px 1px #8caeee;
+    box-shadow: 0px 0px 5px 1px #e5e5e6;
     margin: 1px 1px 1px 1px;
+    list-style: none;
 }
-.nav ul li a{
+.nav ul li .info_ti{
     text-decoration: none;
     justify-content: center;
+    color: black;
 }
 .footer{
-    box-shadow: 0px 0px 5px 1px #8caeee;
+    box-shadow: 0px 0px 5px 1px #e5e7ea;
     padding: 5px;
     margin-bottom: 5px;
     width: 100%;
-    background-color: #eaefb4;
+    background-color: #4287ef87;
     bottom: 0px;
-    position: fixed;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -37,13 +38,15 @@
     justify-content: center;
     gap: 10px;
     padding: 18px;
+    list-style: none;
+    color: black;
 }
 .footer ul li{
-    list-style: none;
     box-shadow: 0px 0px 5px 1px #ccc;
     margin: 1px 1px 1px 1px;
 }
 .footer ul li a{
     text-decoration: none;
     justify-content: center;
+    color: black;
 }
