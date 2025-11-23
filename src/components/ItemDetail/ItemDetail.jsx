@@ -1,13 +1,16 @@
 import estilos from '../ItemDetail/itemDetail.module.css'
-import { Link, NavLink } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Counter from '../Counter/Counter'
-import { useState } from "react"
+import { useContext, useState } from "react"
+import { CartContext } from '../../context/CartContext'
 
 const ItemDetail = ({ item }) => {
   const [cantidad, setCantidad] = useState (0)
-  const onAdd = (arg) =>{
+  const {addToCart} = useContext(CartContext)
+  const onAdd = (cantidadItem) =>{
     //console.log(arg)
-    setCantidad(arg)
+    setCantidad(cantidadItem)
+    addToCart(item, cantidad)
   }
   return (
     <div className={estilos.detail}>
@@ -17,9 +20,9 @@ const ItemDetail = ({ item }) => {
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis minima, dolorem corrupti rerum ipsum eaque repellat hic perferendis mollitia earum quis, beatae ea blanditiis voluptates quos ratione quasi dolores architecto?</p>
         <h3>Precio: ${item.price}</h3>
         {
-          cantidad === 0 ? (<h2>Cantidad es 0</h2>) :(<h2>Cantidad es {cantidad}</h2>)
+          cantidad === 0 ? (<Counter stock={item.stock} initial= {1} onAdd={onAdd}/>) :(<h2>Cantidad es {cantidad}</h2>)
         }
-        <Counter stock={item.stock} initial={1} onAdd={onAdd}/>
+        
         <Link to='cart'>Ir al carrito</Link>
       </div>
     </div>
